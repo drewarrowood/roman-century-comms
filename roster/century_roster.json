@@ -1,0 +1,502 @@
+[
+  {
+    "id": "1f6c4598-2867-4cbc-ad5f-3a20bd07cc31",
+    "name": "Centurion - Marcus Porcius Laeca - Centurio Prior",
+    "role": "Centurio Prior"
+  },
+  {
+    "id": "a797def7-5cd3-431b-a563-4d12e19f8385",
+    "name": "Legionnaire I - Gaius Valerius - Optio",
+    "role": "Optio"
+  },
+  {
+    "id": "c655a2e6-1487-4de3-91b4-ad134c59748d",
+    "name": "Legionnaire II - Lucius Domitius - Signifer",
+    "role": "Signifer"
+  },
+  {
+    "id": "6821a8ce-b5b6-4efe-a082-beb6764dbba1",
+    "name": "Legionnaire III - Marcus Marcius - Tesserarius",
+    "role": "Tesserarius"
+  },
+  {
+    "id": "c9e8ae60-0dea-4940-824e-6eddeed536a4",
+    "name": "Legionnaire IV - Publius Terentius - Cornicen",
+    "role": "Cornicen"
+  },
+  {
+    "id": "c91b7cc1-a23f-4d14-8bb8-61e4764e44ac",
+    "name": "Legionnaire V - Quintus Rutilius - Tubicen",
+    "role": "Tubicen"
+  },
+  {
+    "id": "e12064f3-c6e2-4aff-93f8-f243adc8090a",
+    "name": "Legionnaire VI - Titus Livius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "d8cfacd8-7a5e-44b0-a113-fd8d79dd58e3",
+    "name": "Legionnaire VII - Tiberius Publicius",
+    "role": "Miles"
+  },
+  {
+    "id": "fcd33c79-7f6b-4308-8e22-cf9b10fc5eb8",
+    "name": "Legionnaire VIII - Sextus Albinus",
+    "role": "Miles"
+  },
+  {
+    "id": "ed3587eb-cc42-4aad-bc0f-e78dfa1f8476",
+    "name": "Legionnaire IX - Aulus Atilius",
+    "role": "Miles"
+  },
+  {
+    "id": "98e3aebc-deb6-4698-b63e-43b15f66c1b6",
+    "name": "Legionnaire X - Gnaeus Fulvius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "004207d9-6fd1-4e6e-804b-e8815d3f42c4",
+    "name": "Legionnaire XI - Spurius Servilius",
+    "role": "Miles"
+  },
+  {
+    "id": "7650f718-496a-449c-a28b-7dfe28906e9c",
+    "name": "Legionnaire XII - Manius Quinctius",
+    "role": "Miles"
+  },
+  {
+    "id": "2f7f0d7f-b3b0-4072-acb4-4f6e6e34d91d",
+    "name": "Legionnaire XIII - Servius Hostilius",
+    "role": "Miles"
+  },
+  {
+    "id": "09aa596c-de1d-4634-940a-07e9bbb5b9e0",
+    "name": "Legionnaire XIV - Decimus Popillius",
+    "role": "Miles"
+  },
+  {
+    "id": "f7bf68b5-d3e8-4851-afbb-3dbf0e7e94b3",
+    "name": "Legionnaire XV - Numerius Volumnius",
+    "role": "Miles"
+  },
+  {
+    "id": "3bc3a490-cd2c-472f-b9a1-e4264a3f8455",
+    "name": "Legionnaire XVI - Gaius Atilius",
+    "role": "Miles"
+  },
+  {
+    "id": "882baf7a-2962-4855-97e6-5832e9a84948",
+    "name": "Legionnaire XVII - Lucius Fulvius",
+    "role": "Miles"
+  },
+  {
+    "id": "e9604bdb-52b3-40b9-98bb-5eaac07c1614",
+    "name": "Legionnaire XVIII - Marcus Servilius",
+    "role": "Miles"
+  },
+  {
+    "id": "180192f2-c4aa-4fcc-b894-d9d00dd5f288",
+    "name": "Legionnaire XIX - Publius Quinctius",
+    "role": "Miles"
+  },
+  {
+    "id": "4222e05c-8cdb-4e9c-b57c-21c79187d856",
+    "name": "Legionnaire XX - Quintus Hostilius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "2d2c219f-afed-4b85-9bea-9eaf01f60ad9",
+    "name": "Legionnaire XXI - Titus Popillius",
+    "role": "Miles"
+  },
+  {
+    "id": "93476af9-eb63-41e6-bd82-7b86f007b3fc",
+    "name": "Legionnaire XXII - Tiberius Volumnius",
+    "role": "Miles"
+  },
+  {
+    "id": "cf098db6-2430-4203-856e-3900b23173a3",
+    "name": "Legionnaire XXIII - Sextus Postumius",
+    "role": "Miles"
+  },
+  {
+    "id": "ef23bc0e-1cd2-4e23-b923-d375a3d9766f",
+    "name": "Legionnaire XXIV - Aulus Aemilius",
+    "role": "Miles"
+  },
+  {
+    "id": "66ab859c-f30d-425e-b6df-cf62ea6b6715",
+    "name": "Legionnaire XXV - Gnaeus Manlius",
+    "role": "Miles"
+  },
+  {
+    "id": "afe8d100-06b8-4a36-8573-735ae7fd6505",
+    "name": "Legionnaire XXVI - Spurius Plautius",
+    "role": "Miles"
+  },
+  {
+    "id": "2bf3f76e-69fd-49e2-bd48-fe68d6b4618a",
+    "name": "Legionnaire XXVII - Manius Genucius",
+    "role": "Miles"
+  },
+  {
+    "id": "d697becf-c6ae-4423-996e-f0be4a5472ef",
+    "name": "Legionnaire XXVIII - Servius Petillius",
+    "role": "Miles"
+  },
+  {
+    "id": "8e7f8c5c-6ade-4252-904b-396484752fc9",
+    "name": "Legionnaire XXIX - Decimus Vipsanius",
+    "role": "Miles"
+  },
+  {
+    "id": "954f5117-f337-45d1-aa5f-b9ea86362156",
+    "name": "Legionnaire XXX - Numerius Licinius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "4545d6c7-9668-4416-bb4e-29db8c888238",
+    "name": "Legionnaire XXXI - Gaius Aemilius",
+    "role": "Miles"
+  },
+  {
+    "id": "6bf29fd3-34ab-4059-9aef-4bd57735d8ab",
+    "name": "Legionnaire XXXII - Lucius Manlius",
+    "role": "Miles"
+  },
+  {
+    "id": "9c885213-dffe-47dd-847e-7f969f59956e",
+    "name": "Legionnaire XXXIII - Marcus Plautius",
+    "role": "Miles"
+  },
+  {
+    "id": "ff65670a-018d-4bdf-aee1-b67e54db0588",
+    "name": "Legionnaire XXXIV - Publius Genucius",
+    "role": "Miles"
+  },
+  {
+    "id": "46a3de71-8b8f-462c-946d-55ebfd8ae946",
+    "name": "Legionnaire XXXV - Quintus Petillius",
+    "role": "Miles"
+  },
+  {
+    "id": "475d2e78-9ea9-4e4c-9ae8-a23839bfcd5b",
+    "name": "Legionnaire XXXVI - Titus Vipsanius",
+    "role": "Miles"
+  },
+  {
+    "id": "e0f1fa0e-c619-4cf9-9c20-183083dd9f51",
+    "name": "Legionnaire XXXVII - Tiberius Licinius",
+    "role": "Miles"
+  },
+  {
+    "id": "bde7c2ab-2786-43e5-8249-eebdc967a283",
+    "name": "Legionnaire XXXVIII - Sextus Sulpicius",
+    "role": "Miles"
+  },
+  {
+    "id": "c207f9b6-faaf-4a0c-997b-efb42606fae4",
+    "name": "Legionnaire XXXIX - Aulus Aurelius",
+    "role": "Miles"
+  },
+  {
+    "id": "f988ca33-8b15-4daf-87e9-e5affc77c454",
+    "name": "Legionnaire XL - Gnaeus Papirius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "d1f2c7c9-b92c-48ce-9ee2-3520642f39ac",
+    "name": "Legionnaire XLI - Spurius Furius",
+    "role": "Miles"
+  },
+  {
+    "id": "3d6ff026-f3b3-43b4-914b-012fd1d510ef",
+    "name": "Legionnaire XLII - Manius Opimius",
+    "role": "Miles"
+  },
+  {
+    "id": "ae708f43-a5b3-4c8d-86e3-d34c0137218f",
+    "name": "Legionnaire XLIII - Servius Verginius",
+    "role": "Miles"
+  },
+  {
+    "id": "c024bff4-a8d4-4213-b968-65a3a3ae0049",
+    "name": "Legionnaire XLIV - Decimus Sempronius",
+    "role": "Miles"
+  },
+  {
+    "id": "324ff3ea-6f57-459e-8829-28e9b5123254",
+    "name": "Legionnaire XLV - Numerius Claudius",
+    "role": "Miles"
+  },
+  {
+    "id": "9cb94b2f-f867-4b84-b8d1-7b0fe5eb72dd",
+    "name": "Legionnaire XLVI - Gaius Aurelius",
+    "role": "Miles"
+  },
+  {
+    "id": "0262e98b-5cc1-4ebc-950d-5fc696d5dcf2",
+    "name": "Legionnaire XLVII - Lucius Papirius",
+    "role": "Miles"
+  },
+  {
+    "id": "dd992555-8e68-4919-bdda-07f584d6f2f3",
+    "name": "Legionnaire XLVIII - Marcus Furius",
+    "role": "Miles"
+  },
+  {
+    "id": "9e1d391b-afda-4c2b-8d30-b40aa8afd9dc",
+    "name": "Legionnaire XLIX - Publius Opimius",
+    "role": "Miles"
+  },
+  {
+    "id": "0b528e7f-c1d6-44c7-a89f-942b721bc4b5",
+    "name": "Legionnaire L - Quintus Verginius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "11b4c7b0-607e-45ea-a27f-ac6aa07df0fd",
+    "name": "Legionnaire LI - Titus Sempronius",
+    "role": "Miles"
+  },
+  {
+    "id": "9cc690f0-2da6-405a-a457-de8dc4e9e9e2",
+    "name": "Legionnaire LII - Tiberius Claudius",
+    "role": "Miles"
+  },
+  {
+    "id": "60c8ddc8-bf57-4eac-9214-f238c5b17e82",
+    "name": "Legionnaire LIII - Sextus Cassius",
+    "role": "Miles"
+  },
+  {
+    "id": "c63d0508-fd24-439a-a486-57fef4c0a011",
+    "name": "Legionnaire LIV - Aulus Tullius",
+    "role": "Miles"
+  },
+  {
+    "id": "72aa5caf-fb33-4fc2-b91b-43802dcb948f",
+    "name": "Legionnaire LV - Gnaeus Minucius",
+    "role": "Miles"
+  },
+  {
+    "id": "8307ff97-8151-4db9-8fb7-f9b4817d6fa1",
+    "name": "Legionnaire LVI - Spurius Nautius",
+    "role": "Miles"
+  },
+  {
+    "id": "8d0401a5-dfae-430a-881d-1949d9403524",
+    "name": "Legionnaire LVII - Manius Tremellius",
+    "role": "Miles"
+  },
+  {
+    "id": "cb6b79d2-05cd-4e96-a80b-a7acbeb0e089",
+    "name": "Legionnaire LVIII - Servius Fabius",
+    "role": "Miles"
+  },
+  {
+    "id": "b6fce805-a4c4-41eb-8a00-f6d3890327b2",
+    "name": "Legionnaire LIX - Decimus Junius",
+    "role": "Miles"
+  },
+  {
+    "id": "790ccf4b-5b8b-4765-bc1c-1a5a6dd82f7f",
+    "name": "Legionnaire LX - Numerius Caecilius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "3cf95f4c-0a9d-4f28-929b-4fce6e196de3",
+    "name": "Legionnaire LXI - Gaius Tullius",
+    "role": "Miles"
+  },
+  {
+    "id": "2a112785-eb88-459e-a099-cd3cbe593b64",
+    "name": "Legionnaire LXII - Lucius Minucius",
+    "role": "Miles"
+  },
+  {
+    "id": "e29f925d-5bd9-43b3-87e9-80e9a1544bf2",
+    "name": "Legionnaire LXIII - Marcus Nautius",
+    "role": "Miles"
+  },
+  {
+    "id": "b0591608-9e4b-407a-bf43-86694673d1e7",
+    "name": "Legionnaire LXIV - Publius Tremellius",
+    "role": "Miles"
+  },
+  {
+    "id": "93b53805-873b-43ab-a819-fa173a45f27a",
+    "name": "Legionnaire LXV - Quintus Fabius",
+    "role": "Miles"
+  },
+  {
+    "id": "f5a7397b-96f6-447f-8138-08832625bf18",
+    "name": "Legionnaire LXVI - Titus Junius",
+    "role": "Miles"
+  },
+  {
+    "id": "037a435b-391e-4903-8f17-e45571c3134a",
+    "name": "Legionnaire LXVII - Tiberius Caecilius",
+    "role": "Miles"
+  },
+  {
+    "id": "5b808d64-391e-42bc-b640-5aef7684d741",
+    "name": "Legionnaire LXVIII - Sextus Pompeius",
+    "role": "Miles"
+  },
+  {
+    "id": "f1fde5ac-8f39-4e5b-9eb8-7ce823fbd408",
+    "name": "Legionnaire LXIX - Aulus Veturius",
+    "role": "Miles"
+  },
+  {
+    "id": "523c240c-fef6-42ad-bfc6-13cdd4cf2eb7",
+    "name": "Legionnaire LXX - Gnaeus Mucius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "40ff3249-d531-44ff-aafe-b3c44e6233eb",
+    "name": "Legionnaire LXXI - Spurius Sicinius",
+    "role": "Miles"
+  },
+  {
+    "id": "5ac137ae-e66a-4b0e-a6b8-d90ce672604b",
+    "name": "Legionnaire LXXII - Manius Cornelius",
+    "role": "Miles"
+  },
+  {
+    "id": "7c813e9d-0126-4b6d-919e-ddc6d42b244a",
+    "name": "Legionnaire LXXIII - Servius Acilius",
+    "role": "Miles"
+  },
+  {
+    "id": "20404dbf-a67e-40ca-84e7-088bba234ac0",
+    "name": "Legionnaire LXXIV - Decimus Calpurnius",
+    "role": "Miles"
+  },
+  {
+    "id": "ba02fe3b-cd15-4742-b488-bc23ae32f734",
+    "name": "Legionnaire LXXV - Numerius Octavius",
+    "role": "Miles"
+  },
+  {
+    "id": "99354f6a-dff9-4acc-b86d-a1a9416c5d7f",
+    "name": "Legionnaire LXXVI - Gaius Veturius",
+    "role": "Miles"
+  },
+  {
+    "id": "d7d05661-c974-494e-a8e7-639e27ecf9c5",
+    "name": "Legionnaire LXXVII - Lucius Mucius",
+    "role": "Miles"
+  },
+  {
+    "id": "a9294646-5501-426d-91c4-9336749a8ecf",
+    "name": "Legionnaire LXXVIII - Marcus Sicinius",
+    "role": "Miles"
+  },
+  {
+    "id": "c0f86c13-2fd4-4f6e-8bb7-5226419e0d33",
+    "name": "Legionnaire LXXIX - Publius Cornelius",
+    "role": "Miles"
+  },
+  {
+    "id": "52fd2599-9633-45a6-828f-8f6cb3e1d927",
+    "name": "Legionnaire LXXX - Quintus Acilius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "a34bc09c-6622-49b9-8836-24b455c3642e",
+    "name": "Legionnaire LXXXI - Titus Calpurnius",
+    "role": "Miles"
+  },
+  {
+    "id": "f1154cd8-b01e-4d2b-9f12-c5704babbff1",
+    "name": "Legionnaire LXXXII - Tiberius Octavius",
+    "role": "Miles"
+  },
+  {
+    "id": "a2b88a7b-d396-4f69-a3c3-1b05bc115530",
+    "name": "Legionnaire LXXXIII - Sextus Scribonius",
+    "role": "Miles"
+  },
+  {
+    "id": "f3106df9-c66e-42e7-bf4a-6f6c833192fa",
+    "name": "Legionnaire LXXXIV - Aulus Lutatius",
+    "role": "Miles"
+  },
+  {
+    "id": "0cba4d52-1a3e-4194-9e25-dc43ebee271c",
+    "name": "Legionnaire LXXXV - Gnaeus Sextius",
+    "role": "Miles"
+  },
+  {
+    "id": "7f7d8e8f-65e1-4db4-ba17-9bc8169408ef",
+    "name": "Legionnaire LXXXVI - Spurius Valerius",
+    "role": "Miles"
+  },
+  {
+    "id": "fc1094c7-bad0-4f85-93dd-6b7a82951acf",
+    "name": "Legionnaire LXXXVII - Manius Domitius",
+    "role": "Miles"
+  },
+  {
+    "id": "266bf56d-33b9-446e-8f36-20bf6e6015ba",
+    "name": "Legionnaire LXXXVIII - Servius Marcius",
+    "role": "Miles"
+  },
+  {
+    "id": "fbae7c85-cc3f-4394-9395-4fdcd5f21f7a",
+    "name": "Legionnaire LXXXIX - Decimus Terentius",
+    "role": "Miles"
+  },
+  {
+    "id": "f3e2f909-83ac-453a-b27a-0219601c30eb",
+    "name": "Legionnaire XC - Numerius Rutilius - Decanus",
+    "role": "Decanus"
+  },
+  {
+    "id": "21c9a0e5-63a6-4991-9600-c75c9e90ca09",
+    "name": "Legionnaire XCI - Gaius Lutatius",
+    "role": "Miles"
+  },
+  {
+    "id": "a3a0b867-1331-46b6-91c4-04963119996d",
+    "name": "Legionnaire XCII - Lucius Sextius",
+    "role": "Miles"
+  },
+  {
+    "id": "17d0c345-0fc6-47a9-881e-f8363c6ed040",
+    "name": "Legionnaire XCIII - Marcus Valerius",
+    "role": "Miles"
+  },
+  {
+    "id": "fbf66a3d-0041-4b14-8be3-4d294ff66618",
+    "name": "Legionnaire XCIV - Publius Domitius",
+    "role": "Miles"
+  },
+  {
+    "id": "8c3f7a6b-6f29-41ce-b4bb-5f38929f6eaf",
+    "name": "Legionnaire XCV - Quintus Marcius",
+    "role": "Miles"
+  },
+  {
+    "id": "4bb16f16-8757-4c16-844f-180c42afd621",
+    "name": "Legionnaire XCVI - Titus Terentius",
+    "role": "Miles"
+  },
+  {
+    "id": "106396f2-1c62-473b-b4b1-e97c2be1ce3c",
+    "name": "Legionnaire XCVII - Tiberius Rutilius",
+    "role": "Miles"
+  },
+  {
+    "id": "f4680424-6c1b-491d-a20e-dd0466faf90f",
+    "name": "Legionnaire XCVIII - Sextus Livius",
+    "role": "Miles"
+  },
+  {
+    "id": "7dabb90f-654b-4b38-980a-7036317c58e7",
+    "name": "Legionnaire XCIX - Aulus Publicius",
+    "role": "Miles"
+  }
+]

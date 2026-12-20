@@ -1,0 +1,10 @@
+{"n": 1, "name": "Legionnaire I", "compute_s": 0.336, "summary": "664,579 primes <=10M; sum=3,203,324,994,356; 1mod4=332,180; 3mod4=332,398", "arrived_ts": 1797809947.2687225}
+{"n": 2, "name": "Legionnaire II", "compute_s": 0.2872, "summary": "83,660 twin pairs <=15M; sum(p)=580,828,397,126; max=(14,999,459, 14,999,461)", "arrived_ts": 1797809947.2687225}
+{"n": 3, "name": "Legionnaire III", "compute_s": 1.6214, "summary": "Collatz max <=2M: n=1,723,519 (556 steps, peak=46,571,871,940)", "arrived_ts": 1797809947.2687225}
+{"n": 4, "name": "Legionnaire IV", "compute_s": 0.7004, "summary": "sum phi(n)<=2M = 1,215,854,699,278; min phi(n)/n at n=510,510 (0.1805253570)", "arrived_ts": 1797809947.2687225}
+{"n": 5, "name": "Legionnaire V", "compute_s": 0.0017, "summary": "1,593 primitive / 12,471 total triples c<=10k; best perimeter p=9,240 (20 triangles)", "arrived_ts": 1797809947.2687225}
+{"n": 7, "name": "Legionnaire VII", "compute_s": 0.0113, "summary": "p(2000): 46 digits, 472081917561...512200344166, digit sum=200", "arrived_ts": 1797809947.2687225}
+{"n": 8, "name": "Legionnaire VIII", "compute_s": 0.0119, "summary": "pi 10,000 digits verified (Chudnovsky+Machin); slice 9991..10000 = 5256375678", "arrived_ts": 1797809947.2687225}
+{"n": 9, "name": "Legionnaire IX", "compute_s": 1.9798, "summary": "56 amicable pairs a<=2M (55 with b<=2M + (1,669,910, 2,062,570)); sum(a+b)=69,525,648; largest by a=(1,798,875, 1,870,245)", "arrived_ts": 1797809960.9056263}
+{"n": 10, "name": "Legionnaire X", "compute_s": 0.4165, "summary": "M(3,000,000)=107; max M=550 at n=1,793,918; min M=-520 at n=2,158,774", "arrived_ts": 1797809960.9056263}
+{"n": 6, "name": "Legionnaire VI", "compute_s": 0.0175, "verify_s": 2.4122, "summary": "105 Carmichael numbers <=10M; sum=321,248,929; largest=9,890,881 (7*11*13*41*241)", "arrived_ts": 1797810014.7158868}
